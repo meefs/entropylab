@@ -3839,5 +3839,7 @@
   "The invoice amount is not the offer's price ({expected} msat).": "O valor da fatura não é o preço da oferta ({expected} msat).",
   "The invoice amount is not the amount the payer's request asked to pay ({expected} msat).": "O valor da fatura não é o valor que a solicitação do pagador pediu para pagar ({expected} msat).",
   "{name} is a {from} key, but Network is set to {to}. Update Existing Key will replace it with a {to} key; Derive New Key will keep it and add a {to} key.": "{name} é uma chave {from}, mas a Rede está definida como {to}. Atualizar Chave Existente a substituirá por uma chave {to}; Derivar Nova Chave a manterá e adicionará uma chave {to}.",
-  "Bitcoin keys can hold real money. Continue only if the input was generated securely and has always been kept secret.": "Chaves Bitcoin podem conter dinheiro real. Continue somente se a entrada foi gerada com segurança e sempre foi mantida em segredo."
+  "Bitcoin keys can hold real money. Continue only if the input was generated securely and has always been kept secret.": "Chaves Bitcoin podem conter dinheiro real. Continue somente se a entrada foi gerada com segurança e sempre foi mantida em segredo.",
+  "No {type} address can start with “{prefix}”: they run from {first} to {last}.": "Nenhum endereço {type} pode começar com “{prefix}”: eles vão de {first} a {last}.",
+  "No {type} address can start with “{prefix}”.": "Nenhum endereço {type} pode começar com “{prefix}”."
 }
